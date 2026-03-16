@@ -1,0 +1,56 @@
+# Helper files
+HELP.md
+
+# Build output directories
+target/
+**/target/
+
+# Maven wrapper files
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignore IntelliJ IDEA specific files
+.idea
+*.iws
+*.iml
+*.ipr
+
+# Ignore Eclipse specific files
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# Ignore NetBeans specific files
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Ignore VS Code specific files
+.vscode/
+
+# Ignore Java build artifacts (e.g. JAR, WAR)
+*.jar
+*.war
+
+# Ignore system files (macOS, Windows)
+.DS_Store
+Thumbs.db
+
+# Ignore Python virtual environments (if applicable)
+venv/
+__pycache__
+
+# Ignore log and temporary files
+*.log
+*.tmp
+
+# Ignore specific configuration files or folders
+.mvn/wrapper/maven-wrapper.jar
